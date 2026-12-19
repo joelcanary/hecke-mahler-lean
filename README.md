@@ -19,6 +19,9 @@ The statements, with the two definitions they use, are in [`Challenge.lean`](Cha
 [`Solution.lean`](Solution.lean) imports the proofs. No `sorry`, no `native_decide`; every result depends only on
 `propext`, `Classical.choice` and `Quot.sound`.
 
+Registered in Palomar as [PALOMAR-2026-12-18-000168](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000168)
+(commit `dc1c301`, Lean and Mathlib 4.35.0).
+
 ## The proof
 
 Write `α = 1/θ > 1` and `f_α(z) = ∑_{n ≥ 1} z^{⌊nα⌋}`.
@@ -49,7 +52,7 @@ The series `∑ (g − 1) g^{-⌊jβ⌋}` was studied by Bundschuh (1980); the a
 Hecke–Mahler series at several points is known under conditions on the partial quotients of `θ` or on the bases
 (Nishioka, Masser, and later work on Sturmian numbers). Bugeaud, Kim, Laurent and Nogueira (2021) proved the
 linear independence of `1, ξ₀, ξ₁` for Sturmian numbers with the same base and slope, by a method close to this
-one. The statement here is that of a manuscript by the author, submitted for publication; the sources and the
+one. The statement here is that of an unpublished manuscript by the author, not yet refereed; the sources and the
 comparison with earlier results are in `formalization.yaml`.
 
 ## Build
